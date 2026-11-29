@@ -86,10 +86,10 @@ Earlier work:
 **Latest pull requests and issues**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/Sahvendra7/Sahvendra7/pull/2) in [Sahvendra7/Sahvendra7](https://github.com/Sahvendra7/Sahvendra7)
-2. 💪 Opened PR [#2](https://github.com/Sahvendra7/Sahvendra7/pull/2) in [Sahvendra7/Sahvendra7](https://github.com/Sahvendra7/Sahvendra7)
-3. 🎉 Merged PR [#1](https://github.com/Sahvendra7/Sahvendra7/pull/1) in [Sahvendra7/Sahvendra7](https://github.com/Sahvendra7/Sahvendra7)
-4. 💪 Opened PR [#1](https://github.com/Sahvendra7/Sahvendra7/pull/1) in [Sahvendra7/Sahvendra7](https://github.com/Sahvendra7/Sahvendra7)
+1. 🚀 Published release [Configure 2026 submission assets (CFG-QBYF)](https://github.com/Sahvendra7/counterflow/releases/tag/submission-cfg-qbyf) in [Sahvendra7/counterflow](https://github.com/Sahvendra7/counterflow)
+2. 🎉 Merged PR [#2](https://github.com/Sahvendra7/Sahvendra7/pull/2) in [Sahvendra7/Sahvendra7](https://github.com/Sahvendra7/Sahvendra7)
+3. 💪 Opened PR [#2](https://github.com/Sahvendra7/Sahvendra7/pull/2) in [Sahvendra7/Sahvendra7](https://github.com/Sahvendra7/Sahvendra7)
+4. 🎉 Merged PR [#1](https://github.com/Sahvendra7/Sahvendra7/pull/1) in [Sahvendra7/Sahvendra7](https://github.com/Sahvendra7/Sahvendra7)
 <!--END_SECTION:activity-->
 
 <picture>
