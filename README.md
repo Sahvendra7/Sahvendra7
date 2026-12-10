@@ -86,10 +86,10 @@ Earlier work:
 **Latest pull requests and issues**
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/Sahvendra7/corrective-RAG-academic-analyser/pull/1) in [Sahvendra7/corrective-RAG-academic-analyser](https://github.com/Sahvendra7/corrective-RAG-academic-analyser)
-2. 🎉 Merged PR [#4](https://github.com/Sahvendra7/wordbridge/pull/4) in [Sahvendra7/wordbridge](https://github.com/Sahvendra7/wordbridge)
-3. 💪 Opened PR [#4](https://github.com/Sahvendra7/wordbridge/pull/4) in [Sahvendra7/wordbridge](https://github.com/Sahvendra7/wordbridge)
-4. 🎉 Merged PR [#3](https://github.com/Sahvendra7/wordbridge/pull/3) in [Sahvendra7/wordbridge](https://github.com/Sahvendra7/wordbridge)
+1. 🎉 Merged PR [#1](https://github.com/Sahvendra7/corrective-RAG-academic-analyser/pull/1) in [Sahvendra7/corrective-RAG-academic-analyser](https://github.com/Sahvendra7/corrective-RAG-academic-analyser)
+2. 💪 Opened PR [#1](https://github.com/Sahvendra7/corrective-RAG-academic-analyser/pull/1) in [Sahvendra7/corrective-RAG-academic-analyser](https://github.com/Sahvendra7/corrective-RAG-academic-analyser)
+3. 🎉 Merged PR [#4](https://github.com/Sahvendra7/wordbridge/pull/4) in [Sahvendra7/wordbridge](https://github.com/Sahvendra7/wordbridge)
+4. 💪 Opened PR [#4](https://github.com/Sahvendra7/wordbridge/pull/4) in [Sahvendra7/wordbridge](https://github.com/Sahvendra7/wordbridge)
 <!--END_SECTION:activity-->
 
 <picture>
