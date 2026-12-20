@@ -86,10 +86,10 @@ Earlier work:
 **Latest pull requests and issues**
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#68](https://github.com/Sahvendra7/umami/pull/68) in [Sahvendra7/umami](https://github.com/Sahvendra7/umami)
-2. 🎉 Merged PR [#67](https://github.com/Sahvendra7/umami/pull/67) in [Sahvendra7/umami](https://github.com/Sahvendra7/umami)
-3. 💪 Opened PR [#67](https://github.com/Sahvendra7/umami/pull/67) in [Sahvendra7/umami](https://github.com/Sahvendra7/umami)
-4. ❌ Closed PR [#53](https://github.com/Sahvendra7/umami/pull/53) in [Sahvendra7/umami](https://github.com/Sahvendra7/umami)
+1. 💪 Opened PR [#112](https://github.com/Sahvendra7/umami/pull/112) in [Sahvendra7/umami](https://github.com/Sahvendra7/umami)
+2. 🎉 Merged PR [#111](https://github.com/Sahvendra7/umami/pull/111) in [Sahvendra7/umami](https://github.com/Sahvendra7/umami)
+3. 💪 Opened PR [#111](https://github.com/Sahvendra7/umami/pull/111) in [Sahvendra7/umami](https://github.com/Sahvendra7/umami)
+4. 🎉 Merged PR [#110](https://github.com/Sahvendra7/umami/pull/110) in [Sahvendra7/umami](https://github.com/Sahvendra7/umami)
 <!--END_SECTION:activity-->
 
 <picture>
